@@ -21,7 +21,7 @@ enum Action {
 
 ***
 
-The WebSocket returns a status message containing the trayId with the following format
+The WebSocket returns a json status message containing the trayId with the following format
 ```typescript
 type StatusMessage {
   trayId: String;
