@@ -1,13 +1,11 @@
 # Sending a message
 The WebSocket expects json data of type MessageReq:
 ```typescript
-{
 type MessageReq = {
   action: Action;
   text: String;
   chatId: UUID;
   trayId: String
-};
 }
 ```
 >Where Action is the Action-Enum with values:
@@ -20,6 +18,8 @@ enum Action {
 }
 ```
 >UUID is the UUID-Type from 'crypto'
+
+***
 
 The WebSocket returns a status message containing the trayId with the following format
 ```typescript
