@@ -1,5 +1,4 @@
-# Messages
-## Sending a message
+# Sending a message
 The WebSocket expects json data of type MessageReq:
 ```typescript
 {
@@ -31,7 +30,7 @@ type StatusMessage {
 }
 ```
 
-## Receiving a message
+# Receiving a message
 The WebSocket returns json data with format:
 ```typescript
 type Message = {
