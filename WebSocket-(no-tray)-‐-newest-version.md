@@ -56,9 +56,9 @@ timestamp: Date.now() // optional for now
 ``` typescript
 const msg = { 
 action: Action.AddClientToChatNoConfirm | Action.RemoveClientFromChatNoConfirm,
-content: "95be7dfb-0ed7-4e1e-a681-2ee0160e6063" // UUID of clientthat should be added / removed from chat
-senderID: "95be7dfb-0ed7-4e1e-a681-2ee0160e6063"
-chatID: "7dd3e5b9-ff40-4c63-80a0-b541326814d5" // chat the client should be added / removed from
+content: "95be7dfb-0ed7-4e1e-a681-2ee0160e6063", // UUID of client that should be added / removed from chat
+senderID: "95be7dfb-0ed7-4e1e-a681-2ee0160e6063",
+chatID: "7dd3e5b9-ff40-4c63-80a0-b541326814d5", // chat the client should be added / removed from
 timestamp: Date.now() // optional for now
 }
 ```
