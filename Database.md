@@ -39,7 +39,7 @@ Example:
   ```plaintext
   chat:{chatId}:users
   ├─ user1-uuid : "admin"
-  └─ user2-uuid : "member"
+  └─ user2-uuid : "admin"
   ```
 
 ### 2: `chat:{chatId}:settings`
