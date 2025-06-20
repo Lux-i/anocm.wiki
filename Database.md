@@ -1,4 +1,5 @@
-# Users Key Format
+# Users
+## User Key Format
 User keys are stored in the following format:
 
 `user:{userId}`
