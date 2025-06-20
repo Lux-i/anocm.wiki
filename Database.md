@@ -33,7 +33,7 @@ Each chat consists of three main components, each stored as a separate Redis has
 ### 1: `chat:{chatId}:users`
 - **Purpose:** Maps users to their roles within the chat (`admin` or `member`).
 - **Structure:**  
-  Redis Hash where keys are user IDs and values are their roles. Anonymous Users are deleted automatically after their own respective ttl expires. In private chats (Chats with 2 users) both users have the admin role
+  Redis Hash where keys are user IDs and values are their roles. Anonymous Users are deleted automatically after their own respective ttl expires. In private chats (Chats with 2 users) both users have the admin role.
 
 Example:
   ```plaintext
