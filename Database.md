@@ -37,7 +37,7 @@ Each chat consists of three main components, each stored as a separate Redis has
 
 Example:
   ```plaintext
-  chat:"UUID":users
+  chat:{chatId}:users
   ├─ user1-uuid : "admin"
   └─ user2-uuid : "member"
   ```
@@ -54,7 +54,7 @@ Redis Hash:
 Example:
 
 ```plaintext
-chat:"UUID":settings
+chat:{chatId}:settings
  ├─ defaultMessageTTL : "600"
  ├─ minMessageTTL : "60"
  └─ maxMessageTTL : "3600"
@@ -72,7 +72,7 @@ Redis Hash:
 Example:
 
 ```plaintext
-chat:"UUID":messages
+chat:{chatId}:messages
  ├─ 1718889600000 : '{"senderID":"user1-uuid","content":"Hello!"}'
  └─ 1718889660000 : '{"senderID":"user2-uuid","content":"Hi there!"}'
   ```
