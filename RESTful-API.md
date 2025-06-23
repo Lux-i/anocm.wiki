@@ -3,3 +3,8 @@ The API is split into multiple versions, currently only v1 and v2. This document
 Example url: `localhost:8080/api/v2/user/login`.
 
 # API V2
+This list contains all the API Requests that can be made, as well as the requirements, response and functionality.
+
+**Chat functions**:
+### `\newchat`
+> TODO
