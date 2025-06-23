@@ -5,6 +5,55 @@ Example url: `localhost:8080/api/v2/user/login`.
 # API V2
 This list contains all the API Requests that can be made, as well as the requirements, response and functionality.
 
-**Chat functions**:
-### `\newchat`
-> TODO
+### Chat functions:
+## `\newchat`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\getchat`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\getChatSettings`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\adduser`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\remuser`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\send_message`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\getChatList`
+**Input**:
+
+**Response**:
+
+**Function**:
+***
+### User Functions:
+
