@@ -5,7 +5,7 @@ Example url: `localhost:8080/api/v2/user/login`.
 # API V2
 This list contains all the API Requests that can be made, as well as the requirements, response and functionality.
 
-### Chat functions:
+### Chat Routes:
 ## `\newchat`
 **Input**:
 
@@ -55,7 +55,7 @@ This list contains all the API Requests that can be made, as well as the require
 
 **Function**:
 ***
-### User Functions:
+### User Routes:
 
 ## `\newano`
 **Input**:
