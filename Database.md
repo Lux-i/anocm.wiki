@@ -7,7 +7,7 @@ User keys are stored in the following format:
 ## User Data Structure
 
 Users in this system are represented as Redis hashes.  
-Each user has a unique ID and is stored with attributes such as username, hashed password, token, and optional TTL (for anonymous users).
+Each user has a unique ID and is stored with attributes such as username, hashed password, token, and optional TTL (for anonymous users). Each user has a chatList Array with all the chats they are in.
 
 
 User:
@@ -15,13 +15,15 @@ User:
 user:{uuid}
  ├─ username: "name"
  ├─ password: "argon2-hash" 
- └─ token: "uuid"
+ ├─ token: "uuid"
+ └─ chatList: []
   ```
 Anonymous user:
   ```plaintext
 user:{uuid}
  ├─ UUID: "uuid"
- └─ token: "uuid"
+ ├─ token: "uuid"
+ └─ chatList: []
   ```
 
 # Chats
