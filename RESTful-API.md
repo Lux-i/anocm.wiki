@@ -57,3 +57,30 @@ This list contains all the API Requests that can be made, as well as the require
 ***
 ### User Functions:
 
+## `\newano`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\newuser`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\login`
+**Input**:
+
+**Response**:
+
+**Function**:
+
+## `\getUsers`
+**Input**:
+
+**Response**:
+
+**Function**:
