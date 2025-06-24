@@ -71,7 +71,7 @@ export function setUser(id: UUID, ws: WebSocket): void
 ```
 
 This function is called when a User connects to the WebSocket-Server.
-It maps the given UUID *id* to the given WebSocket connection *ws*.
+It maps the given UUID **id** to the given WebSocket connection **ws**.
 If a previous connection was still set, it is deleted from the map.
 This function also sets up a disconnect event, that automatically deletes the mapping if the disconnecting WebSocket connection is the users currently mapped connection.
 
@@ -80,14 +80,14 @@ _server/src/modules/userManager/userManager.ts_
 export function isConnected(id: UUID): boolean
 ```
 
-Checks if the given UUID *id* has an entry in the map and if the mapped WebSocket connection has the readyState WebSocket.OPEN.
+Checks if the given UUID **id** has an entry in the map and if the mapped WebSocket connection has the readyState WebSocket.OPEN.
 
 _server/src/modules/userManager/userManager.ts_
 ```typescript
 export function sendMessage(id: UUID, message: WsMessage): boolean
 ```
 
-Sends the given WsMessage *message* to the given user with UUID *id*.
+Sends the given WsMessage **message** to the given user with UUID *id*.
 Before sending, it calls isConnected, returning false if isConnected returns false.
 If isConnected is true, the WebSocket connection is retrieved from the map, message sent and true returned.
 
