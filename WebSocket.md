@@ -1,5 +1,3 @@
-# WebSocket Manager
-
 # WebSocket Message
 WebSockets support broadcasting messages in chats, if provided with token authentification.
 
@@ -61,3 +59,6 @@ export async function initWebsocketWithUserManager(message: WsMessage,ws: WebSoc
 ```
 
 This uses the connection functionality of the userManager to connect a UUID to a websocket connection. The function needs the websocket that sent the init request - which is handled by the server. It is important that the websocket message has the `Action.Init` action, else the router will not ignore the message. Here only senderID and token are important, the rest can contain dummy values.
+
+# WebSocket Manager
+The WebSocket Manager is an internal helper responsible for mapping UUID's to WebSocket connections and provides utility to send messages to a specific UUID and connection checks
