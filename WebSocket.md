@@ -61,4 +61,39 @@ export async function initWebsocketWithUserManager(message: WsMessage,ws: WebSoc
 This uses the connection functionality of the userManager to connect a UUID to a websocket connection. The function needs the websocket that sent the init request - which is handled by the server. It is important that the websocket message has the `Action.Init` action, else the router will not ignore the message. Here only senderID and token are important, the rest can contain dummy values.
 
 # WebSocket Manager
-The WebSocket Manager is an internal helper responsible for mapping UUID's to WebSocket connections and provides utility to send messages to a specific UUID and connection checks
+The WebSocket Manager is an internal helper responsible for mapping UUID's to WebSocket connections, also providing the utility to send messages to a specific UUID as well as connection checks
+
+## Functions
+
+_server/src/modules/userManager/userManager.ts_
+```typescript
+export function setUser(id: UUID, ws: WebSocket): void
+```
+
+This function is called when a User connects to the WebSocket-Server.
+It maps the given UUID *id* to the given WebSocket connection *ws*.
+If a previous connection was still set, it is deleted from the map.
+This function also sets up a disconnect event, that automatically deletes the mapping if the disconnecting WebSocket connection is the users currently mapped connection.
+
+_server/src/modules/userManager/userManager.ts_
+```typescript
+export function isConnected(id: UUID): boolean
+```
+
+Checks if the given UUID *id* has an entry in the map and if the mapped WebSocket connection has the readyState WebSocket.OPEN.
+
+_server/src/modules/userManager/userManager.ts_
+```typescript
+export function sendMessage(id: UUID, message: WsMessage): boolean
+```
+
+Sends the given WsMessage *message* to the given user with UUID *id*.
+Before sending, it calls isConnected, returning false if isConnected returns false.
+If isConnected is true, the WebSocket connection is retrieved from the map, message sent and true returned.
+
+_server/src/modules/userManager/userManager.ts_
+```typescript
+export function getConnectedCount(): number
+```
+
+Returns the size of the map.
