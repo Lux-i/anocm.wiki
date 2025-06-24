@@ -87,7 +87,7 @@ _server/src/modules/userManager/userManager.ts_
 export function sendMessage(id: UUID, message: WsMessage): boolean
 ```
 
-Sends the given WsMessage **message** to the given user with UUID *id*.
+Sends the given WsMessage **message** to the given user with UUID **id**.
 Before sending, it calls isConnected, returning false if isConnected returns false.
 If isConnected is true, the WebSocket connection is retrieved from the map, message sent and true returned.
 
