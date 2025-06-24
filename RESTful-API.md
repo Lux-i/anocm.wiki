@@ -26,14 +26,14 @@ or
 - success: false
 - error: caught error message or "Error creating Chat"
 
-**Function**:
+**Function**: Create a new chat
 
 ## `\getchat`
 **Input**:
 
 - chatId
-- userId
 - token
+- userId
 
 **Response**:
 
@@ -45,7 +45,7 @@ or
 - success: false
 - error: caught error message or "Missing parameters in query."
 
-**Function**:
+**Function**: Get chat with the given Chat-ID
 
 ## `\getChatMesages`
 **Input**:
@@ -64,6 +64,8 @@ or
 - success: false
 - error: caught error message or "Missing parameters in query."
 
+**Function**: Get messages of the Chat with the given Chat-ID
+
 ## `\getChatSettings`
 **Input**:
 
@@ -74,14 +76,14 @@ or
 **Response**:
 
 - success: true or false
-- userData: chat
+- userData: chat (contains settings)
 
 or
 
 - success: false
 - error: caught error message or "Missing parameters in query."
 
-**Function**:
+**Function**: Get settings of the Chat with the given Chat-ID
 
 ## `\adduser`
 **Input**:
@@ -100,7 +102,7 @@ or
 - success: false
 - error: caught error message or "Error adding User"
 
-**Function**:
+**Function**: Add user to the chat with the given Chat-ID
 
 ## `\remuser`
 **Input**:
@@ -119,7 +121,7 @@ or
 - success: false
 - error: caught error message or "Error removing User"
 
-**Function**:
+**Function**: Remove user from the chat with the given Chat-ID
 
 ## `\send_message`
 **Input**:
@@ -140,7 +142,7 @@ or
 - success: false
 - error: caught error message or "Sender is not in Chat!" or a response from the Database
 
-**Function**:
+**Function**: Send a message to the chat with the given Chat-ID
 
 ## `\getChatList`
 **Input**:
@@ -158,7 +160,7 @@ or
 - success: false
 - error: caught error message or "Missing parameters in query." or nothing
 
-**Function**:
+**Function**: Get a list of all chats where the given user is inside
 ***
 # User Routes:
 
@@ -177,7 +179,7 @@ or
 - success: false
 - error: caught error message
 
-**Function**:
+**Function**: Create a new anonymous user
 
 ## `\newuser`
 **Input**:
@@ -196,7 +198,7 @@ or
 - success: false
 - error: caught error message or "Error creating User"
 
-**Function**:
+**Function**: Create a new registered user
 
 ## `\login`
 **Input**:
@@ -215,11 +217,40 @@ or
 - success: false
 - error: caught error message or "Error logging in"
 
-**Function**:
+**Function**: Log in a user (works for both registered and anonymous users)
 
 ## `\getUsers`
 **Input**:
 
+- none required
+
 **Response**:
 
-**Function**:
+- success: true
+- userData: users
+
+or
+
+- success: false
+- error: caught error message
+
+**Function**: Get all users that are not anonymous
+
+## `\getUsername`
+**Input**:
+
+- searchUserId
+- userId
+- token
+
+**Response**:
+
+- success: true
+- userData: username
+
+or
+
+- success: false
+- error: caught error message or nothing
+
+**Function**: Get the username of the user with the given User-ID
