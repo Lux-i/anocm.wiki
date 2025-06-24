@@ -70,7 +70,7 @@ _server/src/modules/userManager/userManager.ts_
 export function setUser(id: UUID, ws: WebSocket): void
 ```
 
-This function is called when a User connects to the WebSocket-Server.
+This function is called when a User connects to the WebSocket-Server (with an Action.INIT message).
 It maps the given UUID **id** to the given WebSocket connection **ws**.
 If a previous connection was still set, it is deleted from the map.
 This function also sets up a disconnect event, that automatically deletes the mapping if the disconnecting WebSocket connection is the users currently mapped connection.
